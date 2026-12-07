@@ -1,2 +1,3 @@
 streamlit
-mathplotlib
+matplotlib
+numpy
