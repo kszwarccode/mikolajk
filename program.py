@@ -192,7 +192,7 @@ def narysuj_czapke(ax, cx, cy, opadajaca=True):
             edgecolor="#CBD5E1",
             linewidth=1.2,
             zorder=6,
-        ) 
+        )
         ax.add_patch(futerko)
 
     pompon = patches.Circle(
@@ -230,7 +230,6 @@ def narysuj_twarz_i_brode(ax, cx, cy):
         ax.add_patch(oko)
         ax.add_patch(rumieniec)
 
-    # Obliczanie ciemniejszego koloru nosa względem koloru skóry
     try:
         rgb_skora = mcolors.to_rgb(kolor_skory)
         kolor_nosa = mcolors.to_hex([max(0, c - 0.1) for c in rgb_skora])
@@ -239,11 +238,11 @@ def narysuj_twarz_i_brode(ax, cx, cy):
 
     nos = patches.Circle(
         (cx, cy - 0.05), radius=0.12, facecolor=kolor_nosa, edgecolor="none", zorder=6
-    ) 
+    )
     ax.add_patch(nos)
 
     if ma_brode:
-        elementy_brody = [ 
+        elementy_brody = [
             (cx, cy - 0.85, 0.55),
             (cx - 0.45, cy - 0.72, 0.48),
             (cx + 0.45, cy - 0.72, 0.48),
@@ -329,7 +328,6 @@ def narysuj_reke(ax, cx, cy, strona="lewa"):
     )
     ax.add_patch(mankiet)
 
-    # Rękawica dostosowana do koloru stroju (lub ciemniejszego odcienia)
     dlon_x = srodek_mankietu_x + kierunek * 0.08
     dlon_y = nadgarstek_y - 0.34
     dlon = patches.Ellipse(
